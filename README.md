@@ -1,16 +1,11 @@
-## Hi there 👋
-
-<!--
-**wtnLG/wtnLG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+┌─────────────────────────────────────────────────┐
+│ # Luiz Gustavo Conceição Lopes                  │
+│ Estagiário em Engenharia de Dados | SQL • ...   │
+│                                                  │
+│ [SQL] [Python] [Power BI] [AWS] [Git]          │
+│                                                  │
+│ 📚 Cursando ADS na UniCesumar (3º período)     │
+│ 🚀 Em transição de carreira para Dados         │
+│ 📧 luizgustavo9911lg@gmail.com                  │
+│ 🔗 linkedin.com/in/wtnlg                        │
+└─────────────────────────────────────────────────┘
